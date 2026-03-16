@@ -23,7 +23,7 @@
   ```haskell
   --funcao auxiliar (exerc. 8 de MyFunctions1.hs)
   isVowel :: Char -> Bool
-  isVowel c = c == 'a' || c == 'e' || c == 'i' || c == 'o' || c == 'u'  --poderia ser feito usando guards também
+  isVowel c = c == 'a' || c == 'e' || c == 'i' || c == 'o' || c == 'u'  --pode-se fazer com guards
 
   --retorna apenas as vogais
   onlyVowels :: String -> String
@@ -40,7 +40,7 @@
   ```
   </ul>
 
-  
+  ![exerc1](https://github.com/user-attachments/assets/d3178b46-6a24-4456-a662-632dfe476f43)
   
   <li><b>EXERCÍCIO 2</b></li>
   <ul>
@@ -62,6 +62,8 @@
   onlyLongWords strs = filter (\s -> length s > 10) strs
   ```
   </ul>
+
+  ![exerc2](https://github.com/user-attachments/assets/f144a7d9-9187-4311-bc2e-dd4e27bd6c4e)
   
   <li><b>EXERCÍCIO 3</b></li>
   <ul>
@@ -83,7 +85,10 @@
   countSpaces :: String -> Int
   countSpaces str = length (filter (\c -> c == ' ') str)  --ou ainda: (== ' ')
   ```
-  </ul> 
+  </ul>
+
+  ![exerc3](https://github.com/user-attachments/assets/5a0d6ead-8268-48a2-be7d-bdf848ad83c3)
+  
 </ul>
 
 <h2>FONTES</h2>
